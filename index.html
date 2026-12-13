@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="login" hidden>
+    <form id="loginForm" class="card">
+      <h1>Student Portal</h1>
+      <small>Sign in to continue</small>
+
+      <label>
+        Username or student email
+        <input class="field" name="user" autocomplete="username" required>
+      </label>
+
+      <label>
+        Password
+        <input class="field" name="pass" type="password" autocomplete="current-password" required>
+      </label>
+
+      <p id="error" class="bad" role="alert"></p>
+      <button class="btn primary">Sign in</button>
+    </form>
+  </div>
+
+  <div id="app" hidden>
+    <aside id="side">
+      <div class="brand">Student Portal</div>
+      <nav id="nav"></nav>
+    </aside>
+
+    <main>
+      <header>
+        <button class="btn" id="menu" aria-label="Menu">☰</button>
+        <div>
+          <h1 id="title"></h1>
+          <small id="who"></small>
+        </div>
+        <button class="btn theme"></button>
+      </header>
+
+      <section id="view"></section>
+    </main>
+  </div>
+
+  <div id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
